@@ -2,597 +2,597 @@
 === Outer Fold 1/10 ===
   Inner fold 1/10, hidden=1, val MSE=913.6606
   Inner fold 1/10, hidden=2, val MSE=437.3438
-  Inner fold 1/10, hidden=5, val MSE=443.8363
-  Inner fold 1/10, hidden=10, val MSE=525.3203
-  Inner fold 1/10, hidden=50, val MSE=453.2064
+  Inner fold 1/10, hidden=5, val MSE=443.8362
+  Inner fold 1/10, hidden=10, val MSE=524.9481
+  Inner fold 1/10, hidden=50, val MSE=453.1707
   Inner fold 2/10, hidden=1, val MSE=281.4921
-  Inner fold 2/10, hidden=2, val MSE=281.4922
-  Inner fold 2/10, hidden=5, val MSE=303.7104
-  Inner fold 2/10, hidden=10, val MSE=233.0717
-  Inner fold 2/10, hidden=50, val MSE=306.1753
-  Inner fold 3/10, hidden=1, val MSE=265.6421
-  Inner fold 3/10, hidden=2, val MSE=279.7757
-  Inner fold 3/10, hidden=5, val MSE=320.3151
-  Inner fold 3/10, hidden=10, val MSE=330.9492
-  Inner fold 3/10, hidden=50, val MSE=354.6787
+  Inner fold 2/10, hidden=2, val MSE=281.4921
+  Inner fold 2/10, hidden=5, val MSE=303.6121
+  Inner fold 2/10, hidden=10, val MSE=233.3229
+  Inner fold 2/10, hidden=50, val MSE=305.9867
+  Inner fold 3/10, hidden=1, val MSE=265.6422
+  Inner fold 3/10, hidden=2, val MSE=279.7758
+  Inner fold 3/10, hidden=5, val MSE=321.2850
+  Inner fold 3/10, hidden=10, val MSE=330.8852
+  Inner fold 3/10, hidden=50, val MSE=354.6133
   Inner fold 4/10, hidden=1, val MSE=227.6839
   Inner fold 4/10, hidden=2, val MSE=224.7523
-  Inner fold 4/10, hidden=5, val MSE=257.6616
-  Inner fold 4/10, hidden=10, val MSE=226.5099
-  Inner fold 4/10, hidden=50, val MSE=243.2441
-  Inner fold 5/10, hidden=1, val MSE=1127.3361
-  Inner fold 5/10, hidden=2, val MSE=432.3203
-  Inner fold 5/10, hidden=5, val MSE=652.8949
-  Inner fold 5/10, hidden=10, val MSE=629.4208
-  Inner fold 5/10, hidden=50, val MSE=488.7097
+  Inner fold 4/10, hidden=5, val MSE=255.3461
+  Inner fold 4/10, hidden=10, val MSE=226.8244
+  Inner fold 4/10, hidden=50, val MSE=243.4286
+  Inner fold 5/10, hidden=1, val MSE=1127.3357
+  Inner fold 5/10, hidden=2, val MSE=432.3204
+  Inner fold 5/10, hidden=5, val MSE=652.8948
+  Inner fold 5/10, hidden=10, val MSE=629.6578
+  Inner fold 5/10, hidden=50, val MSE=488.5134
   Inner fold 6/10, hidden=1, val MSE=978.4027
-  Inner fold 6/10, hidden=2, val MSE=428.1224
-  Inner fold 6/10, hidden=5, val MSE=473.5636
+  Inner fold 6/10, hidden=2, val MSE=428.1627
+  Inner fold 6/10, hidden=5, val MSE=473.8340
   Inner fold 6/10, hidden=10, val MSE=318.2455
-  Inner fold 6/10, hidden=50, val MSE=289.6094
-  Inner fold 7/10, hidden=1, val MSE=174.0957
-  Inner fold 7/10, hidden=2, val MSE=174.1202
-  Inner fold 7/10, hidden=5, val MSE=237.3599
-  Inner fold 7/10, hidden=10, val MSE=274.7365
-  Inner fold 7/10, hidden=50, val MSE=352.1020
+  Inner fold 6/10, hidden=50, val MSE=290.7870
+  Inner fold 7/10, hidden=1, val MSE=174.0956
+  Inner fold 7/10, hidden=2, val MSE=174.1203
+  Inner fold 7/10, hidden=5, val MSE=237.3600
+  Inner fold 7/10, hidden=10, val MSE=275.2406
+  Inner fold 7/10, hidden=50, val MSE=352.2688
   Inner fold 8/10, hidden=1, val MSE=1143.8689
   Inner fold 8/10, hidden=2, val MSE=409.6308
-  Inner fold 8/10, hidden=5, val MSE=513.7694
+  Inner fold 8/10, hidden=5, val MSE=513.7693
   Inner fold 8/10, hidden=10, val MSE=552.2382
-  Inner fold 8/10, hidden=50, val MSE=745.5546
+  Inner fold 8/10, hidden=50, val MSE=745.5648
   Inner fold 9/10, hidden=1, val MSE=298.9166
   Inner fold 9/10, hidden=2, val MSE=320.8910
-  Inner fold 9/10, hidden=5, val MSE=346.5714
-  Inner fold 9/10, hidden=10, val MSE=348.3287
-  Inner fold 9/10, hidden=50, val MSE=273.9212
-  Inner fold 10/10, hidden=1, val MSE=272.9205
-  Inner fold 10/10, hidden=2, val MSE=451.1842
-  Inner fold 10/10, hidden=5, val MSE=272.4635
-  Inner fold 10/10, hidden=10, val MSE=282.1740
-  Inner fold 10/10, hidden=50, val MSE=379.4055
+  Inner fold 9/10, hidden=5, val MSE=346.5715
+  Inner fold 9/10, hidden=10, val MSE=348.2747
+  Inner fold 9/10, hidden=50, val MSE=273.9593
+  Inner fold 10/10, hidden=1, val MSE=272.9206
+  Inner fold 10/10, hidden=2, val MSE=451.1841
+  Inner fold 10/10, hidden=5, val MSE=271.6012
+  Inner fold 10/10, hidden=10, val MSE=281.8914
+  Inner fold 10/10, hidden=50, val MSE=379.4946
 
-Outer fold nÂº1 results:
+Outer fold nº1 results:
  ANN test MSE: 580.0986
  Linear test MSE: 548.7713
  Baseline test MSE: 552.3778
  Best h*: 2
- Best Î»*: 59.636233
+ Best lambda*: 59.6362
 
 === Outer Fold 2/10 ===
-  Inner fold 1/10, hidden=1, val MSE=192.9408
-  Inner fold 1/10, hidden=2, val MSE=188.8981
-  Inner fold 1/10, hidden=5, val MSE=171.9191
-  Inner fold 1/10, hidden=10, val MSE=184.7814
-  Inner fold 1/10, hidden=50, val MSE=153.3239
+  Inner fold 1/10, hidden=1, val MSE=192.9409
+  Inner fold 1/10, hidden=2, val MSE=188.8982
+  Inner fold 1/10, hidden=5, val MSE=172.2159
+  Inner fold 1/10, hidden=10, val MSE=184.8835
+  Inner fold 1/10, hidden=50, val MSE=153.4131
   Inner fold 2/10, hidden=1, val MSE=387.8670
-  Inner fold 2/10, hidden=2, val MSE=407.1773
-  Inner fold 2/10, hidden=5, val MSE=468.6700
-  Inner fold 2/10, hidden=10, val MSE=618.2696
-  Inner fold 2/10, hidden=50, val MSE=607.6332
+  Inner fold 2/10, hidden=2, val MSE=407.1774
+  Inner fold 2/10, hidden=5, val MSE=468.6698
+  Inner fold 2/10, hidden=10, val MSE=618.7867
+  Inner fold 2/10, hidden=50, val MSE=607.6384
   Inner fold 3/10, hidden=1, val MSE=270.7489
-  Inner fold 3/10, hidden=2, val MSE=276.8101
-  Inner fold 3/10, hidden=5, val MSE=348.5653
-  Inner fold 3/10, hidden=10, val MSE=282.0705
-  Inner fold 3/10, hidden=50, val MSE=273.0349
+  Inner fold 3/10, hidden=2, val MSE=276.7905
+  Inner fold 3/10, hidden=5, val MSE=348.5266
+  Inner fold 3/10, hidden=10, val MSE=281.8112
+  Inner fold 3/10, hidden=50, val MSE=272.9093
   Inner fold 4/10, hidden=1, val MSE=346.2161
-  Inner fold 4/10, hidden=2, val MSE=507.8560
+  Inner fold 4/10, hidden=2, val MSE=507.8556
   Inner fold 4/10, hidden=5, val MSE=415.9283
-  Inner fold 4/10, hidden=10, val MSE=488.5523
-  Inner fold 4/10, hidden=50, val MSE=428.7028
+  Inner fold 4/10, hidden=10, val MSE=488.7359
+  Inner fold 4/10, hidden=50, val MSE=428.9489
   Inner fold 5/10, hidden=1, val MSE=347.8709
-  Inner fold 5/10, hidden=2, val MSE=341.8885
-  Inner fold 5/10, hidden=5, val MSE=481.9452
-  Inner fold 5/10, hidden=10, val MSE=661.5218
-  Inner fold 5/10, hidden=50, val MSE=565.8484
+  Inner fold 5/10, hidden=2, val MSE=341.8886
+  Inner fold 5/10, hidden=5, val MSE=481.8130
+  Inner fold 5/10, hidden=10, val MSE=661.0855
+  Inner fold 5/10, hidden=50, val MSE=565.0143
   Inner fold 6/10, hidden=1, val MSE=412.3483
   Inner fold 6/10, hidden=2, val MSE=1024.5228
-  Inner fold 6/10, hidden=5, val MSE=426.5483
-  Inner fold 6/10, hidden=10, val MSE=476.5802
-  Inner fold 6/10, hidden=50, val MSE=438.8311
+  Inner fold 6/10, hidden=5, val MSE=426.5484
+  Inner fold 6/10, hidden=10, val MSE=475.5295
+  Inner fold 6/10, hidden=50, val MSE=438.4448
   Inner fold 7/10, hidden=1, val MSE=960.8356
   Inner fold 7/10, hidden=2, val MSE=360.6983
-  Inner fold 7/10, hidden=5, val MSE=389.7759
-  Inner fold 7/10, hidden=10, val MSE=392.6439
-  Inner fold 7/10, hidden=50, val MSE=425.0724
+  Inner fold 7/10, hidden=5, val MSE=389.7758
+  Inner fold 7/10, hidden=10, val MSE=393.3051
+  Inner fold 7/10, hidden=50, val MSE=424.6865
   Inner fold 8/10, hidden=1, val MSE=1123.0223
-  Inner fold 8/10, hidden=2, val MSE=492.7554
-  Inner fold 8/10, hidden=5, val MSE=452.1992
-  Inner fold 8/10, hidden=10, val MSE=499.4779
-  Inner fold 8/10, hidden=50, val MSE=595.8565
-  Inner fold 9/10, hidden=1, val MSE=367.0840
+  Inner fold 8/10, hidden=2, val MSE=492.7556
+  Inner fold 8/10, hidden=5, val MSE=452.2083
+  Inner fold 8/10, hidden=10, val MSE=500.8615
+  Inner fold 8/10, hidden=50, val MSE=595.8820
+  Inner fold 9/10, hidden=1, val MSE=367.0839
   Inner fold 9/10, hidden=2, val MSE=320.7373
   Inner fold 9/10, hidden=5, val MSE=370.3777
-  Inner fold 9/10, hidden=10, val MSE=398.6428
-  Inner fold 9/10, hidden=50, val MSE=399.8431
+  Inner fold 9/10, hidden=10, val MSE=398.5131
+  Inner fold 9/10, hidden=50, val MSE=399.6167
   Inner fold 10/10, hidden=1, val MSE=345.3027
-  Inner fold 10/10, hidden=2, val MSE=345.3027
+  Inner fold 10/10, hidden=2, val MSE=345.3026
   Inner fold 10/10, hidden=5, val MSE=313.7971
-  Inner fold 10/10, hidden=10, val MSE=341.7219
-  Inner fold 10/10, hidden=50, val MSE=379.9201
+  Inner fold 10/10, hidden=10, val MSE=341.0608
+  Inner fold 10/10, hidden=50, val MSE=380.1333
 
-Outer fold nÂº2 results:
- ANN test MSE: 320.2798
+Outer fold nº2 results:
+ ANN test MSE: 320.1128
  Linear test MSE: 322.4919
  Baseline test MSE: 540.8181
  Best h*: 5
- Best Î»*: 59.636233
+ Best lambda*: 59.6362
 
 === Outer Fold 3/10 ===
   Inner fold 1/10, hidden=1, val MSE=302.1125
-  Inner fold 1/10, hidden=2, val MSE=312.5254
-  Inner fold 1/10, hidden=5, val MSE=388.5558
-  Inner fold 1/10, hidden=10, val MSE=312.0344
-  Inner fold 1/10, hidden=50, val MSE=377.5018
+  Inner fold 1/10, hidden=2, val MSE=312.5255
+  Inner fold 1/10, hidden=5, val MSE=388.5557
+  Inner fold 1/10, hidden=10, val MSE=312.2104
+  Inner fold 1/10, hidden=50, val MSE=377.7762
   Inner fold 2/10, hidden=1, val MSE=656.9086
-  Inner fold 2/10, hidden=2, val MSE=309.0340
-  Inner fold 2/10, hidden=5, val MSE=329.0055
-  Inner fold 2/10, hidden=10, val MSE=348.3856
-  Inner fold 2/10, hidden=50, val MSE=396.8791
+  Inner fold 2/10, hidden=2, val MSE=309.0341
+  Inner fold 2/10, hidden=5, val MSE=328.9594
+  Inner fold 2/10, hidden=10, val MSE=347.8154
+  Inner fold 2/10, hidden=50, val MSE=396.7372
   Inner fold 3/10, hidden=1, val MSE=210.8861
-  Inner fold 3/10, hidden=2, val MSE=210.8995
-  Inner fold 3/10, hidden=5, val MSE=182.8594
-  Inner fold 3/10, hidden=10, val MSE=259.3593
-  Inner fold 3/10, hidden=50, val MSE=235.9141
-  Inner fold 4/10, hidden=1, val MSE=231.3346
+  Inner fold 3/10, hidden=2, val MSE=210.8994
+  Inner fold 3/10, hidden=5, val MSE=183.0556
+  Inner fold 3/10, hidden=10, val MSE=259.2680
+  Inner fold 3/10, hidden=50, val MSE=235.7874
+  Inner fold 4/10, hidden=1, val MSE=231.3345
   Inner fold 4/10, hidden=2, val MSE=249.9211
-  Inner fold 4/10, hidden=5, val MSE=304.6055
-  Inner fold 4/10, hidden=10, val MSE=247.7733
-  Inner fold 4/10, hidden=50, val MSE=321.6853
+  Inner fold 4/10, hidden=5, val MSE=304.5978
+  Inner fold 4/10, hidden=10, val MSE=247.1400
+  Inner fold 4/10, hidden=50, val MSE=321.6506
   Inner fold 5/10, hidden=1, val MSE=452.8589
   Inner fold 5/10, hidden=2, val MSE=1551.5532
-  Inner fold 5/10, hidden=5, val MSE=552.2555
-  Inner fold 5/10, hidden=10, val MSE=982.8198
-  Inner fold 5/10, hidden=50, val MSE=785.5681
+  Inner fold 5/10, hidden=5, val MSE=551.7283
+  Inner fold 5/10, hidden=10, val MSE=982.8286
+  Inner fold 5/10, hidden=50, val MSE=785.7527
   Inner fold 6/10, hidden=1, val MSE=534.5103
-  Inner fold 6/10, hidden=2, val MSE=477.5364
+  Inner fold 6/10, hidden=2, val MSE=477.5367
   Inner fold 6/10, hidden=5, val MSE=564.4241
-  Inner fold 6/10, hidden=10, val MSE=569.5468
-  Inner fold 6/10, hidden=50, val MSE=532.8796
+  Inner fold 6/10, hidden=10, val MSE=569.6131
+  Inner fold 6/10, hidden=50, val MSE=532.9066
   Inner fold 7/10, hidden=1, val MSE=319.3023
   Inner fold 7/10, hidden=2, val MSE=319.3414
   Inner fold 7/10, hidden=5, val MSE=267.5871
-  Inner fold 7/10, hidden=10, val MSE=411.5891
-  Inner fold 7/10, hidden=50, val MSE=328.5255
-  Inner fold 8/10, hidden=1, val MSE=480.4744
+  Inner fold 7/10, hidden=10, val MSE=412.1573
+  Inner fold 7/10, hidden=50, val MSE=328.0450
+  Inner fold 8/10, hidden=1, val MSE=480.4745
   Inner fold 8/10, hidden=2, val MSE=480.4747
   Inner fold 8/10, hidden=5, val MSE=520.5488
-  Inner fold 8/10, hidden=10, val MSE=528.2679
-  Inner fold 8/10, hidden=50, val MSE=540.4648
+  Inner fold 8/10, hidden=10, val MSE=528.6312
+  Inner fold 8/10, hidden=50, val MSE=540.0486
   Inner fold 9/10, hidden=1, val MSE=1082.6621
   Inner fold 9/10, hidden=2, val MSE=310.7639
-  Inner fold 9/10, hidden=5, val MSE=312.5475
-  Inner fold 9/10, hidden=10, val MSE=281.6520
-  Inner fold 9/10, hidden=50, val MSE=355.9320
+  Inner fold 9/10, hidden=5, val MSE=312.5476
+  Inner fold 9/10, hidden=10, val MSE=281.6559
+  Inner fold 9/10, hidden=50, val MSE=355.9590
   Inner fold 10/10, hidden=1, val MSE=793.2311
-  Inner fold 10/10, hidden=2, val MSE=439.6797
-  Inner fold 10/10, hidden=5, val MSE=423.8877
-  Inner fold 10/10, hidden=10, val MSE=581.1238
-  Inner fold 10/10, hidden=50, val MSE=541.7717
+  Inner fold 10/10, hidden=2, val MSE=439.6795
+  Inner fold 10/10, hidden=5, val MSE=424.0112
+  Inner fold 10/10, hidden=10, val MSE=581.1237
+  Inner fold 10/10, hidden=50, val MSE=541.9214
 
-Outer fold nÂº3 results:
+Outer fold nº3 results:
  ANN test MSE: 251.7785
  Linear test MSE: 266.7207
  Baseline test MSE: 539.3031
  Best h*: 5
- Best Î»*: 59.636233
+ Best lambda*: 59.6362
 
 === Outer Fold 4/10 ===
   Inner fold 1/10, hidden=1, val MSE=248.8217
-  Inner fold 1/10, hidden=2, val MSE=275.6079
+  Inner fold 1/10, hidden=2, val MSE=275.6080
   Inner fold 1/10, hidden=5, val MSE=284.6641
-  Inner fold 1/10, hidden=10, val MSE=331.7722
-  Inner fold 1/10, hidden=50, val MSE=359.3737
-  Inner fold 2/10, hidden=1, val MSE=374.2159
+  Inner fold 1/10, hidden=10, val MSE=331.6822
+  Inner fold 1/10, hidden=50, val MSE=359.3672
+  Inner fold 2/10, hidden=1, val MSE=374.2160
   Inner fold 2/10, hidden=2, val MSE=371.7760
-  Inner fold 2/10, hidden=5, val MSE=389.3017
-  Inner fold 2/10, hidden=10, val MSE=431.4464
-  Inner fold 2/10, hidden=50, val MSE=415.1820
+  Inner fold 2/10, hidden=5, val MSE=389.3016
+  Inner fold 2/10, hidden=10, val MSE=431.3058
+  Inner fold 2/10, hidden=50, val MSE=415.1292
   Inner fold 3/10, hidden=1, val MSE=445.0000
-  Inner fold 3/10, hidden=2, val MSE=460.5110
+  Inner fold 3/10, hidden=2, val MSE=460.5109
   Inner fold 3/10, hidden=5, val MSE=430.2959
-  Inner fold 3/10, hidden=10, val MSE=509.1361
-  Inner fold 3/10, hidden=50, val MSE=474.3094
-  Inner fold 4/10, hidden=1, val MSE=952.9679
-  Inner fold 4/10, hidden=2, val MSE=412.9121
-  Inner fold 4/10, hidden=5, val MSE=410.0939
-  Inner fold 4/10, hidden=10, val MSE=624.9228
-  Inner fold 4/10, hidden=50, val MSE=560.8080
-  Inner fold 5/10, hidden=1, val MSE=972.6329
+  Inner fold 3/10, hidden=10, val MSE=509.0891
+  Inner fold 3/10, hidden=50, val MSE=474.3819
+  Inner fold 4/10, hidden=1, val MSE=952.9672
+  Inner fold 4/10, hidden=2, val MSE=412.9122
+  Inner fold 4/10, hidden=5, val MSE=410.0938
+  Inner fold 4/10, hidden=10, val MSE=625.1260
+  Inner fold 4/10, hidden=50, val MSE=560.8823
+  Inner fold 5/10, hidden=1, val MSE=972.6323
   Inner fold 5/10, hidden=2, val MSE=400.8358
-  Inner fold 5/10, hidden=5, val MSE=366.1292
-  Inner fold 5/10, hidden=10, val MSE=351.6339
-  Inner fold 5/10, hidden=50, val MSE=342.3723
+  Inner fold 5/10, hidden=5, val MSE=366.1285
+  Inner fold 5/10, hidden=10, val MSE=351.2713
+  Inner fold 5/10, hidden=50, val MSE=342.3063
   Inner fold 6/10, hidden=1, val MSE=986.8351
-  Inner fold 6/10, hidden=2, val MSE=597.3046
-  Inner fold 6/10, hidden=5, val MSE=338.4275
-  Inner fold 6/10, hidden=10, val MSE=372.6201
-  Inner fold 6/10, hidden=50, val MSE=439.2936
+  Inner fold 6/10, hidden=2, val MSE=597.3045
+  Inner fold 6/10, hidden=5, val MSE=338.9037
+  Inner fold 6/10, hidden=10, val MSE=372.3714
+  Inner fold 6/10, hidden=50, val MSE=439.1237
   Inner fold 7/10, hidden=1, val MSE=194.7247
   Inner fold 7/10, hidden=2, val MSE=193.0895
-  Inner fold 7/10, hidden=5, val MSE=246.7188
-  Inner fold 7/10, hidden=10, val MSE=278.7537
-  Inner fold 7/10, hidden=50, val MSE=330.2354
-  Inner fold 8/10, hidden=1, val MSE=917.4525
-  Inner fold 8/10, hidden=2, val MSE=501.3275
+  Inner fold 7/10, hidden=5, val MSE=246.6623
+  Inner fold 7/10, hidden=10, val MSE=278.9434
+  Inner fold 7/10, hidden=50, val MSE=330.0875
+  Inner fold 8/10, hidden=1, val MSE=917.4526
+  Inner fold 8/10, hidden=2, val MSE=501.4456
   Inner fold 8/10, hidden=5, val MSE=472.1981
-  Inner fold 8/10, hidden=10, val MSE=459.1595
-  Inner fold 8/10, hidden=50, val MSE=487.5098
+  Inner fold 8/10, hidden=10, val MSE=459.3316
+  Inner fold 8/10, hidden=50, val MSE=487.1312
   Inner fold 9/10, hidden=1, val MSE=263.2162
-  Inner fold 9/10, hidden=2, val MSE=265.5930
-  Inner fold 9/10, hidden=5, val MSE=288.9509
-  Inner fold 9/10, hidden=10, val MSE=272.7873
-  Inner fold 9/10, hidden=50, val MSE=207.6226
-  Inner fold 10/10, hidden=1, val MSE=292.9834
+  Inner fold 9/10, hidden=2, val MSE=265.5932
+  Inner fold 9/10, hidden=5, val MSE=288.9511
+  Inner fold 9/10, hidden=10, val MSE=272.7875
+  Inner fold 9/10, hidden=50, val MSE=207.7344
+  Inner fold 10/10, hidden=1, val MSE=292.9835
   Inner fold 10/10, hidden=2, val MSE=299.1137
-  Inner fold 10/10, hidden=5, val MSE=525.1981
-  Inner fold 10/10, hidden=10, val MSE=380.7615
-  Inner fold 10/10, hidden=50, val MSE=465.8263
+  Inner fold 10/10, hidden=5, val MSE=525.3115
+  Inner fold 10/10, hidden=10, val MSE=380.7599
+  Inner fold 10/10, hidden=50, val MSE=465.4806
 
-Outer fold nÂº4 results:
- ANN test MSE: 405.7903
+Outer fold nº4 results:
+ ANN test MSE: 405.3924
  Linear test MSE: 317.2460
  Baseline test MSE: 503.3896
  Best h*: 5
- Best Î»*: 71.968567
+ Best lambda*: 71.9686
 
 === Outer Fold 5/10 ===
   Inner fold 1/10, hidden=1, val MSE=1025.0444
-  Inner fold 1/10, hidden=2, val MSE=247.1847
-  Inner fold 1/10, hidden=5, val MSE=298.4290
-  Inner fold 1/10, hidden=10, val MSE=292.1166
-  Inner fold 1/10, hidden=50, val MSE=355.6857
+  Inner fold 1/10, hidden=2, val MSE=247.1906
+  Inner fold 1/10, hidden=5, val MSE=299.3735
+  Inner fold 1/10, hidden=10, val MSE=292.3409
+  Inner fold 1/10, hidden=50, val MSE=355.6776
   Inner fold 2/10, hidden=1, val MSE=251.0981
   Inner fold 2/10, hidden=2, val MSE=219.6879
-  Inner fold 2/10, hidden=5, val MSE=256.5896
-  Inner fold 2/10, hidden=10, val MSE=195.4680
-  Inner fold 2/10, hidden=50, val MSE=263.0312
-  Inner fold 3/10, hidden=1, val MSE=399.5975
-  Inner fold 3/10, hidden=2, val MSE=489.6980
-  Inner fold 3/10, hidden=5, val MSE=485.8622
-  Inner fold 3/10, hidden=10, val MSE=525.8962
-  Inner fold 3/10, hidden=50, val MSE=484.4435
+  Inner fold 2/10, hidden=5, val MSE=256.5895
+  Inner fold 2/10, hidden=10, val MSE=195.4688
+  Inner fold 2/10, hidden=50, val MSE=263.3022
+  Inner fold 3/10, hidden=1, val MSE=399.5976
+  Inner fold 3/10, hidden=2, val MSE=489.6981
+  Inner fold 3/10, hidden=5, val MSE=485.8621
+  Inner fold 3/10, hidden=10, val MSE=525.8554
+  Inner fold 3/10, hidden=50, val MSE=484.8187
   Inner fold 4/10, hidden=1, val MSE=511.3448
   Inner fold 4/10, hidden=2, val MSE=511.3448
   Inner fold 4/10, hidden=5, val MSE=640.9244
-  Inner fold 4/10, hidden=10, val MSE=558.7496
-  Inner fold 4/10, hidden=50, val MSE=568.5640
+  Inner fold 4/10, hidden=10, val MSE=558.7495
+  Inner fold 4/10, hidden=50, val MSE=568.5925
   Inner fold 5/10, hidden=1, val MSE=295.2358
   Inner fold 5/10, hidden=2, val MSE=356.2596
-  Inner fold 5/10, hidden=5, val MSE=358.6934
-  Inner fold 5/10, hidden=10, val MSE=387.7525
-  Inner fold 5/10, hidden=50, val MSE=472.5435
+  Inner fold 5/10, hidden=5, val MSE=358.6953
+  Inner fold 5/10, hidden=10, val MSE=387.8355
+  Inner fold 5/10, hidden=50, val MSE=472.9293
   Inner fold 6/10, hidden=1, val MSE=923.1875
   Inner fold 6/10, hidden=2, val MSE=375.8344
   Inner fold 6/10, hidden=5, val MSE=368.3170
-  Inner fold 6/10, hidden=10, val MSE=472.0797
-  Inner fold 6/10, hidden=50, val MSE=406.3806
+  Inner fold 6/10, hidden=10, val MSE=472.0796
+  Inner fold 6/10, hidden=50, val MSE=406.4193
   Inner fold 7/10, hidden=1, val MSE=943.2245
   Inner fold 7/10, hidden=2, val MSE=370.3246
-  Inner fold 7/10, hidden=5, val MSE=403.1665
+  Inner fold 7/10, hidden=5, val MSE=403.2954
   Inner fold 7/10, hidden=10, val MSE=347.4763
-  Inner fold 7/10, hidden=50, val MSE=439.5444
+  Inner fold 7/10, hidden=50, val MSE=439.4088
   Inner fold 8/10, hidden=1, val MSE=1170.2214
   Inner fold 8/10, hidden=2, val MSE=1172.6685
-  Inner fold 8/10, hidden=5, val MSE=349.8471
-  Inner fold 8/10, hidden=10, val MSE=469.1383
-  Inner fold 8/10, hidden=50, val MSE=496.7165
+  Inner fold 8/10, hidden=5, val MSE=349.2847
+  Inner fold 8/10, hidden=10, val MSE=469.4563
+  Inner fold 8/10, hidden=50, val MSE=496.5074
   Inner fold 9/10, hidden=1, val MSE=356.7180
   Inner fold 9/10, hidden=2, val MSE=336.2810
-  Inner fold 9/10, hidden=5, val MSE=344.6861
-  Inner fold 9/10, hidden=10, val MSE=389.0139
-  Inner fold 9/10, hidden=50, val MSE=359.3104
+  Inner fold 9/10, hidden=5, val MSE=344.6860
+  Inner fold 9/10, hidden=10, val MSE=388.2148
+  Inner fold 9/10, hidden=50, val MSE=359.1022
   Inner fold 10/10, hidden=1, val MSE=407.2383
   Inner fold 10/10, hidden=2, val MSE=407.2383
-  Inner fold 10/10, hidden=5, val MSE=398.2050
-  Inner fold 10/10, hidden=10, val MSE=356.4959
-  Inner fold 10/10, hidden=50, val MSE=338.5555
+  Inner fold 10/10, hidden=5, val MSE=398.2052
+  Inner fold 10/10, hidden=10, val MSE=356.3858
+  Inner fold 10/10, hidden=50, val MSE=338.5434
 
-Outer fold nÂº5 results:
- ANN test MSE: 273.7255
+Outer fold nº5 results:
+ ANN test MSE: 274.4058
  Linear test MSE: 254.2885
  Baseline test MSE: 511.1349
  Best h*: 5
- Best Î»*: 40.949151
+ Best lambda*: 40.9492
 
 === Outer Fold 6/10 ===
   Inner fold 1/10, hidden=1, val MSE=364.4792
   Inner fold 1/10, hidden=2, val MSE=361.0190
-  Inner fold 1/10, hidden=5, val MSE=416.0654
-  Inner fold 1/10, hidden=10, val MSE=296.7465
-  Inner fold 1/10, hidden=50, val MSE=335.8138
-  Inner fold 2/10, hidden=1, val MSE=260.6540
+  Inner fold 1/10, hidden=5, val MSE=416.0296
+  Inner fold 1/10, hidden=10, val MSE=296.9700
+  Inner fold 1/10, hidden=50, val MSE=335.9261
+  Inner fold 2/10, hidden=1, val MSE=260.6541
   Inner fold 2/10, hidden=2, val MSE=889.3954
-  Inner fold 2/10, hidden=5, val MSE=256.5608
-  Inner fold 2/10, hidden=10, val MSE=322.8242
-  Inner fold 2/10, hidden=50, val MSE=247.4297
+  Inner fold 2/10, hidden=5, val MSE=256.5609
+  Inner fold 2/10, hidden=10, val MSE=322.7451
+  Inner fold 2/10, hidden=50, val MSE=246.0228
   Inner fold 3/10, hidden=1, val MSE=196.4002
   Inner fold 3/10, hidden=2, val MSE=201.1753
-  Inner fold 3/10, hidden=5, val MSE=221.5276
-  Inner fold 3/10, hidden=10, val MSE=273.1538
-  Inner fold 3/10, hidden=50, val MSE=304.9711
+  Inner fold 3/10, hidden=5, val MSE=221.5275
+  Inner fold 3/10, hidden=10, val MSE=273.3834
+  Inner fold 3/10, hidden=50, val MSE=305.1675
   Inner fold 4/10, hidden=1, val MSE=368.3455
-  Inner fold 4/10, hidden=2, val MSE=368.3194
-  Inner fold 4/10, hidden=5, val MSE=399.2832
-  Inner fold 4/10, hidden=10, val MSE=491.8793
-  Inner fold 4/10, hidden=50, val MSE=447.0698
-  Inner fold 5/10, hidden=1, val MSE=487.3255
+  Inner fold 4/10, hidden=2, val MSE=368.3193
+  Inner fold 4/10, hidden=5, val MSE=399.2652
+  Inner fold 4/10, hidden=10, val MSE=491.3333
+  Inner fold 4/10, hidden=50, val MSE=446.5657
+  Inner fold 5/10, hidden=1, val MSE=487.3256
   Inner fold 5/10, hidden=2, val MSE=1030.4595
-  Inner fold 5/10, hidden=5, val MSE=447.3023
-  Inner fold 5/10, hidden=10, val MSE=575.3152
-  Inner fold 5/10, hidden=50, val MSE=578.0025
-  Inner fold 6/10, hidden=1, val MSE=1031.2463
-  Inner fold 6/10, hidden=2, val MSE=767.8073
-  Inner fold 6/10, hidden=5, val MSE=642.3458
-  Inner fold 6/10, hidden=10, val MSE=765.0917
-  Inner fold 6/10, hidden=50, val MSE=571.8394
+  Inner fold 5/10, hidden=5, val MSE=447.3022
+  Inner fold 5/10, hidden=10, val MSE=575.3112
+  Inner fold 5/10, hidden=50, val MSE=578.0435
+  Inner fold 6/10, hidden=1, val MSE=1031.2460
+  Inner fold 6/10, hidden=2, val MSE=767.8074
+  Inner fold 6/10, hidden=5, val MSE=642.3461
+  Inner fold 6/10, hidden=10, val MSE=765.4437
+  Inner fold 6/10, hidden=50, val MSE=571.8208
   Inner fold 7/10, hidden=1, val MSE=1108.0115
-  Inner fold 7/10, hidden=2, val MSE=350.3544
-  Inner fold 7/10, hidden=5, val MSE=373.9388
-  Inner fold 7/10, hidden=10, val MSE=359.1576
-  Inner fold 7/10, hidden=50, val MSE=510.3514
+  Inner fold 7/10, hidden=2, val MSE=350.3543
+  Inner fold 7/10, hidden=5, val MSE=374.2245
+  Inner fold 7/10, hidden=10, val MSE=358.7723
+  Inner fold 7/10, hidden=50, val MSE=510.2566
   Inner fold 8/10, hidden=1, val MSE=961.4978
   Inner fold 8/10, hidden=2, val MSE=398.7744
-  Inner fold 8/10, hidden=5, val MSE=302.1830
-  Inner fold 8/10, hidden=10, val MSE=480.1707
-  Inner fold 8/10, hidden=50, val MSE=434.7335
+  Inner fold 8/10, hidden=5, val MSE=302.5038
+  Inner fold 8/10, hidden=10, val MSE=480.6979
+  Inner fold 8/10, hidden=50, val MSE=435.3345
   Inner fold 9/10, hidden=1, val MSE=972.7325
   Inner fold 9/10, hidden=2, val MSE=978.5974
-  Inner fold 9/10, hidden=5, val MSE=195.9299
-  Inner fold 9/10, hidden=10, val MSE=277.2488
-  Inner fold 9/10, hidden=50, val MSE=317.1027
+  Inner fold 9/10, hidden=5, val MSE=196.2648
+  Inner fold 9/10, hidden=10, val MSE=277.2487
+  Inner fold 9/10, hidden=50, val MSE=316.9937
   Inner fold 10/10, hidden=1, val MSE=661.9525
-  Inner fold 10/10, hidden=2, val MSE=319.6752
-  Inner fold 10/10, hidden=5, val MSE=299.3849
-  Inner fold 10/10, hidden=10, val MSE=364.5266
-  Inner fold 10/10, hidden=50, val MSE=344.1166
+  Inner fold 10/10, hidden=2, val MSE=319.6753
+  Inner fold 10/10, hidden=5, val MSE=299.4796
+  Inner fold 10/10, hidden=10, val MSE=365.1121
+  Inner fold 10/10, hidden=50, val MSE=343.8306
 
-Outer fold nÂº6 results:
- ANN test MSE: 290.1695
+Outer fold nº6 results:
+ ANN test MSE: 290.1045
  Linear test MSE: 272.5223
  Baseline test MSE: 502.4962
  Best h*: 5
- Best Î»*: 49.417134
+ Best lambda*: 49.4171
 
 === Outer Fold 7/10 ===
   Inner fold 1/10, hidden=1, val MSE=891.4677
-  Inner fold 1/10, hidden=2, val MSE=304.1439
-  Inner fold 1/10, hidden=5, val MSE=340.7719
+  Inner fold 1/10, hidden=2, val MSE=304.1440
+  Inner fold 1/10, hidden=5, val MSE=340.5261
   Inner fold 1/10, hidden=10, val MSE=399.9455
-  Inner fold 1/10, hidden=50, val MSE=430.1556
+  Inner fold 1/10, hidden=50, val MSE=430.3878
   Inner fold 2/10, hidden=1, val MSE=316.2934
-  Inner fold 2/10, hidden=2, val MSE=316.2914
-  Inner fold 2/10, hidden=5, val MSE=297.0040
-  Inner fold 2/10, hidden=10, val MSE=294.1445
-  Inner fold 2/10, hidden=50, val MSE=259.4388
+  Inner fold 2/10, hidden=2, val MSE=316.2915
+  Inner fold 2/10, hidden=5, val MSE=297.0041
+  Inner fold 2/10, hidden=10, val MSE=294.1419
+  Inner fold 2/10, hidden=50, val MSE=259.3398
   Inner fold 3/10, hidden=1, val MSE=247.5132
-  Inner fold 3/10, hidden=2, val MSE=246.3803
-  Inner fold 3/10, hidden=5, val MSE=345.7031
-  Inner fold 3/10, hidden=10, val MSE=350.7332
-  Inner fold 3/10, hidden=50, val MSE=454.3980
+  Inner fold 3/10, hidden=2, val MSE=246.3717
+  Inner fold 3/10, hidden=5, val MSE=345.7032
+  Inner fold 3/10, hidden=10, val MSE=350.7643
+  Inner fold 3/10, hidden=50, val MSE=453.9299
   Inner fold 4/10, hidden=1, val MSE=942.4520
-  Inner fold 4/10, hidden=2, val MSE=943.1921
-  Inner fold 4/10, hidden=5, val MSE=365.2821
-  Inner fold 4/10, hidden=10, val MSE=256.6658
-  Inner fold 4/10, hidden=50, val MSE=266.3312
-  Inner fold 5/10, hidden=1, val MSE=383.9619
-  Inner fold 5/10, hidden=2, val MSE=346.9762
-  Inner fold 5/10, hidden=5, val MSE=406.0541
-  Inner fold 5/10, hidden=10, val MSE=542.4921
-  Inner fold 5/10, hidden=50, val MSE=469.3537
+  Inner fold 4/10, hidden=2, val MSE=943.1922
+  Inner fold 4/10, hidden=5, val MSE=365.2820
+  Inner fold 4/10, hidden=10, val MSE=256.6026
+  Inner fold 4/10, hidden=50, val MSE=266.1683
+  Inner fold 5/10, hidden=1, val MSE=383.9620
+  Inner fold 5/10, hidden=2, val MSE=346.9761
+  Inner fold 5/10, hidden=5, val MSE=406.9030
+  Inner fold 5/10, hidden=10, val MSE=543.2042
+  Inner fold 5/10, hidden=50, val MSE=469.1166
   Inner fold 6/10, hidden=1, val MSE=501.6535
   Inner fold 6/10, hidden=2, val MSE=506.5137
-  Inner fold 6/10, hidden=5, val MSE=502.3077
-  Inner fold 6/10, hidden=10, val MSE=562.3909
-  Inner fold 6/10, hidden=50, val MSE=624.9208
+  Inner fold 6/10, hidden=5, val MSE=502.3075
+  Inner fold 6/10, hidden=10, val MSE=562.3636
+  Inner fold 6/10, hidden=50, val MSE=625.5800
   Inner fold 7/10, hidden=1, val MSE=322.9684
   Inner fold 7/10, hidden=2, val MSE=382.6436
-  Inner fold 7/10, hidden=5, val MSE=226.8809
-  Inner fold 7/10, hidden=10, val MSE=279.1654
-  Inner fold 7/10, hidden=50, val MSE=195.6201
+  Inner fold 7/10, hidden=5, val MSE=226.8808
+  Inner fold 7/10, hidden=10, val MSE=279.1653
+  Inner fold 7/10, hidden=50, val MSE=195.9740
   Inner fold 8/10, hidden=1, val MSE=330.4048
-  Inner fold 8/10, hidden=2, val MSE=330.7001
-  Inner fold 8/10, hidden=5, val MSE=456.3225
-  Inner fold 8/10, hidden=10, val MSE=633.0746
-  Inner fold 8/10, hidden=50, val MSE=476.5942
+  Inner fold 8/10, hidden=2, val MSE=330.7003
+  Inner fold 8/10, hidden=5, val MSE=456.3224
+  Inner fold 8/10, hidden=10, val MSE=616.0059
+  Inner fold 8/10, hidden=50, val MSE=476.5430
   Inner fold 9/10, hidden=1, val MSE=227.0884
-  Inner fold 9/10, hidden=2, val MSE=219.8306
+  Inner fold 9/10, hidden=2, val MSE=219.8307
   Inner fold 9/10, hidden=5, val MSE=225.6483
-  Inner fold 9/10, hidden=10, val MSE=202.8550
-  Inner fold 9/10, hidden=50, val MSE=223.0666
+  Inner fold 9/10, hidden=10, val MSE=202.8549
+  Inner fold 9/10, hidden=50, val MSE=223.1889
   Inner fold 10/10, hidden=1, val MSE=868.1453
   Inner fold 10/10, hidden=2, val MSE=866.2960
-  Inner fold 10/10, hidden=5, val MSE=605.0520
-  Inner fold 10/10, hidden=10, val MSE=473.2242
-  Inner fold 10/10, hidden=50, val MSE=558.7888
+  Inner fold 10/10, hidden=5, val MSE=605.0521
+  Inner fold 10/10, hidden=10, val MSE=473.2621
+  Inner fold 10/10, hidden=50, val MSE=558.9838
 
-Outer fold nÂº7 results:
- ANN test MSE: 504.3617
+Outer fold nº7 results:
+ ANN test MSE: 504.3363
  Linear test MSE: 447.0168
  Baseline test MSE: 541.8955
  Best h*: 5
- Best Î»*: 59.636233
+ Best lambda*: 59.6362
 
 === Outer Fold 8/10 ===
   Inner fold 1/10, hidden=1, val MSE=1215.4062
   Inner fold 1/10, hidden=2, val MSE=257.9507
-  Inner fold 1/10, hidden=5, val MSE=302.2498
-  Inner fold 1/10, hidden=10, val MSE=332.2413
-  Inner fold 1/10, hidden=50, val MSE=306.6128
+  Inner fold 1/10, hidden=5, val MSE=302.2878
+  Inner fold 1/10, hidden=10, val MSE=333.1576
+  Inner fold 1/10, hidden=50, val MSE=306.6821
   Inner fold 2/10, hidden=1, val MSE=749.4813
   Inner fold 2/10, hidden=2, val MSE=322.1483
-  Inner fold 2/10, hidden=5, val MSE=373.5770
-  Inner fold 2/10, hidden=10, val MSE=491.2728
-  Inner fold 2/10, hidden=50, val MSE=459.3704
-  Inner fold 3/10, hidden=1, val MSE=207.1113
-  Inner fold 3/10, hidden=2, val MSE=220.8756
-  Inner fold 3/10, hidden=5, val MSE=262.1893
-  Inner fold 3/10, hidden=10, val MSE=335.9601
-  Inner fold 3/10, hidden=50, val MSE=450.0162
-  Inner fold 4/10, hidden=1, val MSE=414.4536
+  Inner fold 2/10, hidden=5, val MSE=373.5771
+  Inner fold 2/10, hidden=10, val MSE=491.2726
+  Inner fold 2/10, hidden=50, val MSE=459.4576
+  Inner fold 3/10, hidden=1, val MSE=207.1111
+  Inner fold 3/10, hidden=2, val MSE=220.8760
+  Inner fold 3/10, hidden=5, val MSE=262.1892
+  Inner fold 3/10, hidden=10, val MSE=335.5926
+  Inner fold 3/10, hidden=50, val MSE=450.0261
+  Inner fold 4/10, hidden=1, val MSE=414.4535
   Inner fold 4/10, hidden=2, val MSE=496.4167
-  Inner fold 4/10, hidden=5, val MSE=393.9438
-  Inner fold 4/10, hidden=10, val MSE=471.1006
-  Inner fold 4/10, hidden=50, val MSE=433.4086
+  Inner fold 4/10, hidden=5, val MSE=393.9120
+  Inner fold 4/10, hidden=10, val MSE=470.6950
+  Inner fold 4/10, hidden=50, val MSE=433.3802
   Inner fold 5/10, hidden=1, val MSE=979.0437
-  Inner fold 5/10, hidden=2, val MSE=200.8732
-  Inner fold 5/10, hidden=5, val MSE=358.6535
-  Inner fold 5/10, hidden=10, val MSE=348.1747
-  Inner fold 5/10, hidden=50, val MSE=319.2983
+  Inner fold 5/10, hidden=2, val MSE=200.8733
+  Inner fold 5/10, hidden=5, val MSE=358.6536
+  Inner fold 5/10, hidden=10, val MSE=348.1749
+  Inner fold 5/10, hidden=50, val MSE=319.1045
   Inner fold 6/10, hidden=1, val MSE=505.5430
-  Inner fold 6/10, hidden=2, val MSE=484.9502
-  Inner fold 6/10, hidden=5, val MSE=529.9873
-  Inner fold 6/10, hidden=10, val MSE=435.6197
-  Inner fold 6/10, hidden=50, val MSE=459.2151
-  Inner fold 7/10, hidden=1, val MSE=378.5534
+  Inner fold 6/10, hidden=2, val MSE=484.9503
+  Inner fold 6/10, hidden=5, val MSE=529.9872
+  Inner fold 6/10, hidden=10, val MSE=435.6832
+  Inner fold 6/10, hidden=50, val MSE=458.9275
+  Inner fold 7/10, hidden=1, val MSE=378.5533
   Inner fold 7/10, hidden=2, val MSE=378.7371
-  Inner fold 7/10, hidden=5, val MSE=404.0123
-  Inner fold 7/10, hidden=10, val MSE=448.3837
-  Inner fold 7/10, hidden=50, val MSE=447.1853
+  Inner fold 7/10, hidden=5, val MSE=404.0528
+  Inner fold 7/10, hidden=10, val MSE=447.8193
+  Inner fold 7/10, hidden=50, val MSE=447.2896
   Inner fold 8/10, hidden=1, val MSE=896.8560
-  Inner fold 8/10, hidden=2, val MSE=375.7047
-  Inner fold 8/10, hidden=5, val MSE=353.1508
-  Inner fold 8/10, hidden=10, val MSE=428.2192
-  Inner fold 8/10, hidden=50, val MSE=602.3212
+  Inner fold 8/10, hidden=2, val MSE=375.7046
+  Inner fold 8/10, hidden=5, val MSE=353.2307
+  Inner fold 8/10, hidden=10, val MSE=429.0714
+  Inner fold 8/10, hidden=50, val MSE=602.5967
   Inner fold 9/10, hidden=1, val MSE=1037.6763
   Inner fold 9/10, hidden=2, val MSE=328.0778
-  Inner fold 9/10, hidden=5, val MSE=269.3953
-  Inner fold 9/10, hidden=10, val MSE=295.6760
-  Inner fold 9/10, hidden=50, val MSE=274.7726
+  Inner fold 9/10, hidden=5, val MSE=269.3954
+  Inner fold 9/10, hidden=10, val MSE=295.6840
+  Inner fold 9/10, hidden=50, val MSE=274.8664
   Inner fold 10/10, hidden=1, val MSE=687.1318
-  Inner fold 10/10, hidden=2, val MSE=342.9796
-  Inner fold 10/10, hidden=5, val MSE=302.4102
-  Inner fold 10/10, hidden=10, val MSE=425.9325
-  Inner fold 10/10, hidden=50, val MSE=274.3356
+  Inner fold 10/10, hidden=2, val MSE=342.9798
+  Inner fold 10/10, hidden=5, val MSE=302.5138
+  Inner fold 10/10, hidden=10, val MSE=425.7809
+  Inner fold 10/10, hidden=50, val MSE=274.9950
 
-Outer fold nÂº8 results:
+Outer fold nº8 results:
  ANN test MSE: 546.4113
  Linear test MSE: 507.3675
  Baseline test MSE: 688.2185
  Best h*: 2
- Best Î»*: 40.949151
+ Best lambda*: 40.9492
 
 === Outer Fold 9/10 ===
   Inner fold 1/10, hidden=1, val MSE=887.5687
-  Inner fold 1/10, hidden=2, val MSE=394.3138
+  Inner fold 1/10, hidden=2, val MSE=394.3137
   Inner fold 1/10, hidden=5, val MSE=528.8552
   Inner fold 1/10, hidden=10, val MSE=514.4476
-  Inner fold 1/10, hidden=50, val MSE=615.6528
+  Inner fold 1/10, hidden=50, val MSE=615.7256
   Inner fold 2/10, hidden=1, val MSE=378.8319
   Inner fold 2/10, hidden=2, val MSE=386.6254
-  Inner fold 2/10, hidden=5, val MSE=374.8997
-  Inner fold 2/10, hidden=10, val MSE=425.7439
-  Inner fold 2/10, hidden=50, val MSE=437.3796
+  Inner fold 2/10, hidden=5, val MSE=374.8995
+  Inner fold 2/10, hidden=10, val MSE=424.8290
+  Inner fold 2/10, hidden=50, val MSE=437.3632
   Inner fold 3/10, hidden=1, val MSE=626.7266
-  Inner fold 3/10, hidden=2, val MSE=343.5351
+  Inner fold 3/10, hidden=2, val MSE=343.5350
   Inner fold 3/10, hidden=5, val MSE=377.3726
-  Inner fold 3/10, hidden=10, val MSE=277.6721
-  Inner fold 3/10, hidden=50, val MSE=358.5846
+  Inner fold 3/10, hidden=10, val MSE=276.9836
+  Inner fold 3/10, hidden=50, val MSE=358.6417
   Inner fold 4/10, hidden=1, val MSE=255.7661
   Inner fold 4/10, hidden=2, val MSE=255.8058
   Inner fold 4/10, hidden=5, val MSE=261.2343
-  Inner fold 4/10, hidden=10, val MSE=318.1778
-  Inner fold 4/10, hidden=50, val MSE=275.3003
+  Inner fold 4/10, hidden=10, val MSE=318.1777
+  Inner fold 4/10, hidden=50, val MSE=275.2097
   Inner fold 5/10, hidden=1, val MSE=491.7724
-  Inner fold 5/10, hidden=2, val MSE=532.9730
-  Inner fold 5/10, hidden=5, val MSE=525.4877
-  Inner fold 5/10, hidden=10, val MSE=604.8319
-  Inner fold 5/10, hidden=50, val MSE=659.2968
-  Inner fold 6/10, hidden=1, val MSE=391.9763
-  Inner fold 6/10, hidden=2, val MSE=391.2926
-  Inner fold 6/10, hidden=5, val MSE=400.6722
+  Inner fold 5/10, hidden=2, val MSE=532.9729
+  Inner fold 5/10, hidden=5, val MSE=524.4880
+  Inner fold 5/10, hidden=10, val MSE=604.7191
+  Inner fold 5/10, hidden=50, val MSE=659.4450
+  Inner fold 6/10, hidden=1, val MSE=391.9764
+  Inner fold 6/10, hidden=2, val MSE=391.2928
+  Inner fold 6/10, hidden=5, val MSE=400.6721
   Inner fold 6/10, hidden=10, val MSE=366.2326
-  Inner fold 6/10, hidden=50, val MSE=418.2418
+  Inner fold 6/10, hidden=50, val MSE=418.0814
   Inner fold 7/10, hidden=1, val MSE=278.8377
-  Inner fold 7/10, hidden=2, val MSE=328.1309
-  Inner fold 7/10, hidden=5, val MSE=403.0002
-  Inner fold 7/10, hidden=10, val MSE=410.2380
-  Inner fold 7/10, hidden=50, val MSE=450.9598
+  Inner fold 7/10, hidden=2, val MSE=328.1307
+  Inner fold 7/10, hidden=5, val MSE=403.0000
+  Inner fold 7/10, hidden=10, val MSE=410.2607
+  Inner fold 7/10, hidden=50, val MSE=451.1297
   Inner fold 8/10, hidden=1, val MSE=444.9321
-  Inner fold 8/10, hidden=2, val MSE=429.6839
+  Inner fold 8/10, hidden=2, val MSE=429.6837
   Inner fold 8/10, hidden=5, val MSE=503.8528
-  Inner fold 8/10, hidden=10, val MSE=552.3507
-  Inner fold 8/10, hidden=50, val MSE=558.6663
+  Inner fold 8/10, hidden=10, val MSE=552.6359
+  Inner fold 8/10, hidden=50, val MSE=559.3272
   Inner fold 9/10, hidden=1, val MSE=362.9916
-  Inner fold 9/10, hidden=2, val MSE=391.4365
-  Inner fold 9/10, hidden=5, val MSE=457.7419
-  Inner fold 9/10, hidden=10, val MSE=411.6220
-  Inner fold 9/10, hidden=50, val MSE=374.8099
+  Inner fold 9/10, hidden=2, val MSE=391.4367
+  Inner fold 9/10, hidden=5, val MSE=457.9072
+  Inner fold 9/10, hidden=10, val MSE=410.7024
+  Inner fold 9/10, hidden=50, val MSE=374.9573
   Inner fold 10/10, hidden=1, val MSE=958.9869
-  Inner fold 10/10, hidden=2, val MSE=320.8341
+  Inner fold 10/10, hidden=2, val MSE=320.8339
   Inner fold 10/10, hidden=5, val MSE=261.9415
-  Inner fold 10/10, hidden=10, val MSE=251.3880
-  Inner fold 10/10, hidden=50, val MSE=255.2848
+  Inner fold 10/10, hidden=10, val MSE=251.3878
+  Inner fold 10/10, hidden=50, val MSE=255.2367
 
-Outer fold nÂº9 results:
- ANN test MSE: 326.1740
+Outer fold nº9 results:
+ ANN test MSE: 326.1741
  Linear test MSE: 344.4499
  Baseline test MSE: 537.9130
  Best h*: 2
- Best Î»*: 71.968567
+ Best lambda*: 71.9686
 
 === Outer Fold 10/10 ===
   Inner fold 1/10, hidden=1, val MSE=477.0749
-  Inner fold 1/10, hidden=2, val MSE=477.1030
-  Inner fold 1/10, hidden=5, val MSE=353.2238
-  Inner fold 1/10, hidden=10, val MSE=346.5346
-  Inner fold 1/10, hidden=50, val MSE=422.1867
+  Inner fold 1/10, hidden=2, val MSE=477.1032
+  Inner fold 1/10, hidden=5, val MSE=353.0977
+  Inner fold 1/10, hidden=10, val MSE=346.6689
+  Inner fold 1/10, hidden=50, val MSE=422.1947
   Inner fold 2/10, hidden=1, val MSE=855.5878
-  Inner fold 2/10, hidden=2, val MSE=413.2889
-  Inner fold 2/10, hidden=5, val MSE=344.3147
-  Inner fold 2/10, hidden=10, val MSE=309.8214
-  Inner fold 2/10, hidden=50, val MSE=311.8756
+  Inner fold 2/10, hidden=2, val MSE=413.2890
+  Inner fold 2/10, hidden=5, val MSE=344.1692
+  Inner fold 2/10, hidden=10, val MSE=309.8810
+  Inner fold 2/10, hidden=50, val MSE=312.0984
   Inner fold 3/10, hidden=1, val MSE=465.4031
-  Inner fold 3/10, hidden=2, val MSE=459.0732
-  Inner fold 3/10, hidden=5, val MSE=498.3309
-  Inner fold 3/10, hidden=10, val MSE=772.3979
-  Inner fold 3/10, hidden=50, val MSE=673.4585
-  Inner fold 4/10, hidden=1, val MSE=1033.5680
+  Inner fold 3/10, hidden=2, val MSE=459.0728
+  Inner fold 3/10, hidden=5, val MSE=498.2798
+  Inner fold 3/10, hidden=10, val MSE=772.3977
+  Inner fold 3/10, hidden=50, val MSE=673.6365
+  Inner fold 4/10, hidden=1, val MSE=1033.5677
   Inner fold 4/10, hidden=2, val MSE=393.5718
-  Inner fold 4/10, hidden=5, val MSE=398.6673
-  Inner fold 4/10, hidden=10, val MSE=464.8679
-  Inner fold 4/10, hidden=50, val MSE=326.7585
+  Inner fold 4/10, hidden=5, val MSE=398.7075
+  Inner fold 4/10, hidden=10, val MSE=464.8680
+  Inner fold 4/10, hidden=50, val MSE=325.9551
   Inner fold 5/10, hidden=1, val MSE=972.5859
-  Inner fold 5/10, hidden=2, val MSE=315.8756
-  Inner fold 5/10, hidden=5, val MSE=264.0546
-  Inner fold 5/10, hidden=10, val MSE=295.9488
-  Inner fold 5/10, hidden=50, val MSE=289.0974
+  Inner fold 5/10, hidden=2, val MSE=315.8755
+  Inner fold 5/10, hidden=5, val MSE=264.0545
+  Inner fold 5/10, hidden=10, val MSE=296.0661
+  Inner fold 5/10, hidden=50, val MSE=289.2001
   Inner fold 6/10, hidden=1, val MSE=801.2153
   Inner fold 6/10, hidden=2, val MSE=383.4678
   Inner fold 6/10, hidden=5, val MSE=527.0060
-  Inner fold 6/10, hidden=10, val MSE=411.6041
-  Inner fold 6/10, hidden=50, val MSE=403.5432
+  Inner fold 6/10, hidden=10, val MSE=411.5921
+  Inner fold 6/10, hidden=50, val MSE=403.5606
   Inner fold 7/10, hidden=1, val MSE=424.7294
-  Inner fold 7/10, hidden=2, val MSE=423.7357
+  Inner fold 7/10, hidden=2, val MSE=423.7356
   Inner fold 7/10, hidden=5, val MSE=426.0287
   Inner fold 7/10, hidden=10, val MSE=393.0204
-  Inner fold 7/10, hidden=50, val MSE=311.6336
+  Inner fold 7/10, hidden=50, val MSE=311.4403
   Inner fold 8/10, hidden=1, val MSE=196.1002
-  Inner fold 8/10, hidden=2, val MSE=195.0406
-  Inner fold 8/10, hidden=5, val MSE=233.2075
-  Inner fold 8/10, hidden=10, val MSE=285.7644
-  Inner fold 8/10, hidden=50, val MSE=347.6001
+  Inner fold 8/10, hidden=2, val MSE=195.0407
+  Inner fold 8/10, hidden=5, val MSE=233.2076
+  Inner fold 8/10, hidden=10, val MSE=285.3742
+  Inner fold 8/10, hidden=50, val MSE=347.8942
   Inner fold 9/10, hidden=1, val MSE=1125.5283
   Inner fold 9/10, hidden=2, val MSE=332.6820
-  Inner fold 9/10, hidden=5, val MSE=382.7072
-  Inner fold 9/10, hidden=10, val MSE=557.1973
-  Inner fold 9/10, hidden=50, val MSE=462.4639
+  Inner fold 9/10, hidden=5, val MSE=382.7070
+  Inner fold 9/10, hidden=10, val MSE=557.3964
+  Inner fold 9/10, hidden=50, val MSE=463.0244
   Inner fold 10/10, hidden=1, val MSE=927.8453
-  Inner fold 10/10, hidden=2, val MSE=707.5789
-  Inner fold 10/10, hidden=5, val MSE=689.8969
-  Inner fold 10/10, hidden=10, val MSE=573.3442
-  Inner fold 10/10, hidden=50, val MSE=629.7755
+  Inner fold 10/10, hidden=2, val MSE=707.5790
+  Inner fold 10/10, hidden=5, val MSE=689.4909
+  Inner fold 10/10, hidden=10, val MSE=573.3443
+  Inner fold 10/10, hidden=50, val MSE=629.4745
 
-Outer fold nÂº10 results:
- ANN test MSE: 221.2333
+Outer fold nº10 results:
+ ANN test MSE: 221.0525
  Linear test MSE: 188.4815
  Baseline test MSE: 372.6204
  Best h*: 2
- Best Î»*: 104.811313
+ Best lambda*: 104.8113
 
 === Final Nested Cross-Validation Results ===
-ANN average outer test MSE: 372.0023 Â± 122.7594
-Linear Average outer test MSE: 346.9356 Â± 111.1937
-Baseline Average outer test MSE: 529.0167 Â± 72.4711
+ANN average outer test MSE: 371.9867 ± 122.7251
+Linear Average outer test MSE: 346.9356 ± 111.1937
+Baseline Average outer test MSE: 529.0167 ± 72.4711
 Best hidden units chosen per outer fold: [2 5 5 5 5 5 5 2 2 2]
 Best regularization strength chosen per outer fold: [ 59.63623317  59.63623317  59.63623317  71.9685673   40.94915062
   49.41713361  59.63623317  40.94915062  71.9685673  104.81131342]
